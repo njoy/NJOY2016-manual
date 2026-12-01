@@ -1613,14 +1613,15 @@ convenience of the reader.
    !             errmin, are also tied to errint.  to get maximum
    !             accuracy, set errint to a very small number.
    !             for economical production, use the defaults.)
-   ! card 5
+   ! card 5  (ncards>0 only)
    !    cards    ncards of descriptive comments for mt451
    !             each card delimited with quotes, ended with /.
-   ! card 6
+   ! card 6  (ngrid>0 only)
    !    enode    users energy grid points
    !
-   !     cards 3, 4, 5, 6 must be input for each material desired
-   !     mat=0/ terminates execution of reconr.
+   !     cards 3, 4, 5, 6 (when used) must be input for each 
+   !         material desired
+   ! mat=0/ terminates execution of reconr.
    !
    !-------------------------------------------------------------------
 

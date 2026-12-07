@@ -1583,7 +1583,7 @@ regardless of the actual storage medium.
    !    npend   unit for pendf tape
    !    ngout   unit for input group xsec (gendf) tape
    !            (if zero, group xsecs will be calculated)
-   !            (if iread eq 2 or if mfcov eq 31, 35 or 40 (see
+   !            (if iread eq 2 or if mfcov eq 31, 34 or 40 (see
    !             card 7), then ngout cannot be zero)
    !            (if mfcov eq 35 (see card 7),
    !              ngout cannot be zero)
@@ -1641,7 +1641,8 @@ regardless of the actual storage medium.
    !            the subsection that includes efmean).  The value
    !            for ifissp that appears in njoy's standard output
    !            will equal the subsection containing efmean.
-   !            (if mfcov is not 35, ifissp is ignored)
+   !            (If mfcov is 34, ifissp is the second legendre order)
+   !            (if mfcov is not 34 or 35, ifissp is ignored)
    !    efmean  incident neutron energy (eV).  Process the covar-
    !            iance matrix subsection whose energy interval in-
    !            cludes efmean.  if ifissp=-1 and efmean is not

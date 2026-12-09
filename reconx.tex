@@ -851,7 +851,7 @@ distribution is still given in File 4 for these cases).  The
 current version of RECONR has such a capability, and it can
 be used with RM\index{Reich-Moore!RM} evaluations.  Because of channel-spin
 issues, it works best with RML\index{Reich-Moore-Limited!RML} evaluations.
-See below for a discusion of angular distributions.
+See below for a discussion of angular distributions.
 
 \paragraph{Hybrid R-Function Representation (HRF)}\index{Hybrid R-Function}
 The Hybrid R-Function representation\index{Hybrid R-Function!HRF} treats
@@ -1269,9 +1269,8 @@ module\index{modules!samm@{\ty samm}}) to see
 whether the sammy method is needed.  This depends on whether
 RML\index{Reich-Moore-Limited!RML} resonance parameters are found,
 and whether conversion to RML format has been requested for
-Reich-Moore or Breit-Wigner data (see
-\cword{Want\_SAMRML\_RM}\index{Want\_SAMRML\_RM@{\ty Want\_SAMRML\_RM}}
-and \cword{Want\_SAMRML\_BW}\index{Want\_SAMRML\_BW@{\ty Want\_SAMRML\_BW}}).
+Reich-Moore data (see
+\cword{Want\_SAMRML\_RM}\index{Want\_SAMRML\_RM@{\ty Want\_SAMRML\_RM}}).
 The variable \cword{nmtres} flags the use of SAMMY processing.
 Because RML evaluations can include more than the normal elastic,
 fission, and capture reactions, a list of reactions identified
@@ -1510,24 +1509,19 @@ to see if SAMMY method is needed and measure some sizes),
 \cword{ppsammy}\index{ppsammy@{\ty ppsammy}} (sets up SAMMY
 calculation), \cword{rdsammy}\index{rdsammy@{\ty rdsammy}}
 (reads in File 2 data with optional conversion of
-BW\index{Single-Level Breit-Wigner!SLBW}
-\index{Multi-Level Breit-Wigner!MLBW}
-or RM\index{Reich-Moore!RM} data to
+ RM\index{Reich-Moore!RM} data to
 RML\index{Reich-Moore-Limited!RML} form), and
 \cword{desammy}\index{desammy@{\ty desammy}}
 (cleans up after the SAMMY calculation).  It also exports some
 logical parameters, namely,
 \cword{Want\_Partial\_Derivs},
 \index{Want\_Partial\_Derivs@{\ty Want\_Partial\_Derivs}}
-\cword{Want\_Angular\_Dist},
+\cword{Want\_Angular\_Dist} and 
 \index{Want\_Angular\_Dist@{\ty Want\_Angular\_Dist}}
-\cword{Want\_SAMRML\_RM}
-\index{Want\_SAMRML\_RM@{\ty Want\_SAMRML\_RM}} and
-\cword{Want\_SAMRML\_BW}.
-\index{Want\_SAMRML\_BW@{\ty Want\_SAMRML\_BW}}  See
+\cword{Want\_SAMRML\_RM}.
+\index{Want\_SAMRML\_RM@{\ty Want\_SAMRML\_RM}}  See
 \hyperlink{sERRORRhy}{ERRORR}\index{ERRORR} for the use
-of derivatives.  If conversion from
-BW and/or RM was requested, it is possible to get the
+of derivatives.  If conversion from RM was requested, it is possible to get the
 resulting File 2 values printed out for checking.  Just
 set \cword{imf2} in \cword{sammy.f90} to 1.
 
@@ -1563,7 +1557,7 @@ it normalizes things properly and returns its results.
 Going back to subroutine \cword{setr}, it computes the R-matrix
 first.  It then computes the phase shift, penetrabilities, and
 shift factors.  For non-Coulomb cases, the phase shifts come
-from \cword{sinsix}, and the penetrability $P$ and boundry
+from \cword{sinsix}, and the penetrability $P$ and boundary
 condition $(S-B+iP)^{-1}$ come from \cword{pgh}.  For Coulomb
 cases, subroutine \cword{pghcou}
 \noindent computes all of these
@@ -1753,8 +1747,7 @@ card, followed by $^{235}$U data, a MEND card and a TEND card.
 \item[\cword{calculation of angular distribution not installed}] - \par
    Message comes from several resonance types that do not
    support the calculation of angular distributions.  Some
-   of them can be used if \cword{Want\_SAMRL\_RM} or
-   \cword{Want\_SAMRML\_BW} are true.
+   of them can be used if \cword{Want\_SAMRL\_RM} is true.
 
 \item[\cword{message from s2sammy***multiple isotopes...}] -
 \par
